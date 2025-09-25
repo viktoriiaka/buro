@@ -1,0 +1,38 @@
+body{
+    font-family: Comic sans-serif;
+    text-align: center;
+}
+nav, footer{
+    background-color: #00838F;
+    color: #B2DFDB;
+    padding: 10px;
+}
+main{
+    display: flex;
+}
+#blok_boczny,#sekcja{
+    width: 50%;
+    height: 600px;
+    overflow: auto;
+}
+#blok_boczny{
+    background-color: #B2DFDB;
+}
+img{
+    border-radius: 30px;
+    margin: 7px;
+    float: left;
+}
+li{
+    list-style-type: none;
+    display: block;
+}
+a{
+    color: #B2DFDB;
+    text-decoration: none;
+    margin-left: 50px;
+}
+a:hover{
+    color: white;
+    text-decoration: underline;
+}
